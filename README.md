@@ -1,5 +1,5 @@
 
-<div align="left">
+<div align="right">
 
 # 🔬 EmojiLens
 
